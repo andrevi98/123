@@ -1,0 +1,756 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- If you change the levels or the end date, update the title and description too: search engines read these two lines, not CONFIG. -->
+<title>Year-End Credit Sale | Ohio Real Estate Media</title>
+<meta name="description" content="Prepay for next year's listing media before Dec 31 and get up to 25% extra credit. Spend it on video, photos and drone with Ohio Real Estate Media in Columbus.">
+<link rel="canonical" href="https://ohiorealestatemedia.com/creditsale/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ohiorealestatemedia.com/creditsale/">
+<meta property="og:title" content="Year-End Credit Sale | Ohio Real Estate Media">
+<meta property="og:description" content="Buy credit now. Shoot all year for less. Up to 25% extra credit until Dec 31.">
+<meta property="og:image" content="https://ohiorealestatemedia.com/images/full/estate-aerial.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0A0A0B">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;0,800;1,700;1,800&family=JetBrains+Mono:wght@400;500&display=swap">
+<script>document.documentElement.classList.add("js")</script>
+<style>
+/* ============================================================
+   THEME TOKENS (same palette as the main site)
+   ============================================================ */
+:root {
+  --bg: #0A0A0B;
+  --bg-2: #121214;
+  --bg-3: #1A1A1D;
+  --line: rgba(255,255,255,.09);
+  --line-2: rgba(255,255,255,.16);
+  --ink: #F4F2ED;
+  --ink-2: rgba(244,242,237,.64);
+  --ink-3: rgba(244,242,237,.56);
+  --rec: #FF3B2F;
+  --rec-ink: #FFFFFF;
+  --rec-soft: rgba(255,59,47,.12);
+  --card: #111113;
+  --shadow: 0 30px 80px -30px rgba(0,0,0,.7);
+  --draft: #FFD54A;
+  --ease: cubic-bezier(.2,.7,.2,1);
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: "Inter Tight", system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 17px; line-height: 1.5; -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 2px solid var(--rec); outline-offset: 3px; }
+.mono { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
+.num { font-variant-numeric: tabular-nums; }
+.wrap { width: 100%; max-width: 1320px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 48px); }
+section { position: relative; scroll-margin-top: 72px; }
+
+/* ---------- buttons ---------- */
+.btn {
+  display: inline-flex; align-items: center; gap: 10px; justify-content: center;
+  height: 52px; padding: 0 24px; border-radius: 999px; border: 1px solid transparent;
+  font-weight: 600; font-size: 16px; letter-spacing: -.01em; white-space: nowrap;
+  transition: transform .2s ease, background .2s ease, border-color .2s ease, color .2s ease;
+}
+.btn:active { transform: scale(.98); }
+.btn-rec { background: var(--rec); color: var(--rec-ink); }
+.btn-rec:hover { background: color-mix(in srgb, var(--rec) 88%, #000); }
+.btn-ghost { border-color: var(--line-2); background: transparent; }
+.btn-ghost:hover { border-color: var(--ink); }
+.btn .arr { transition: transform .2s ease; }
+.btn:hover .arr { transform: translateX(3px); }
+
+.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--rec); display: inline-block; flex: none; animation: rec 1.8s infinite; }
+@keyframes rec { 0% { box-shadow: 0 0 0 0 rgba(255,59,47,.55); } 70% { box-shadow: 0 0 0 9px rgba(255,59,47,0); } 100% { box-shadow: 0 0 0 0 rgba(255,59,47,0); } }
+
+.draft {
+  display: inline-block; vertical-align: middle; margin-left: 8px;
+  padding: 4px 7px; border-radius: 4px; background: var(--draft); color: #111;
+  font: 500 10.5px/1 "JetBrains Mono", monospace; letter-spacing: .06em; text-transform: uppercase;
+}
+
+/* ---------- nav ---------- */
+.nav {
+  position: sticky; top: 0; z-index: 50; height: 64px; display: flex; align-items: center;
+  background: color-mix(in srgb, var(--bg) 82%, transparent);
+  backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--line);
+}
+.nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.logo { display: flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: -.02em; font-size: 17px; line-height: 1; }
+.logo small { display: block; font-weight: 500; font-size: 10.5px; letter-spacing: .18em; opacity: .6; margin-top: 4px; font-family: "JetBrains Mono", monospace; }
+.nav-right { display: flex; align-items: center; gap: 10px; }
+.nav .btn { height: 42px; padding: 0 18px; font-size: 14.5px; }
+@media (max-width: 600px) { .nav .btn-ghost { display: none; } .logo small { display: none; } .nav .btn { height: 38px; padding: 0 14px; font-size: 13.5px; } }
+
+/* ---------- paid banner ---------- */
+.paid-banner { background: var(--rec-soft); border-bottom: 1px solid rgba(255,59,47,.35); }
+.paid-banner .wrap { display: flex; align-items: center; gap: 14px; padding-top: 14px; padding-bottom: 14px; }
+.paid-banner p { margin: 0; flex: 1; font-size: 15.5px; }
+.paid-banner button { background: none; border: 0; font-size: 22px; line-height: 1; padding: 4px 8px; opacity: .7; }
+.paid-banner button:hover { opacity: 1; }
+
+/* ---------- hero ---------- */
+.hero { padding: clamp(56px, 9vw, 128px) 0 clamp(48px, 7vw, 96px); overflow: hidden; overflow: clip; }
+.hero-glow {
+  position: absolute; top: -30%; right: -20%; width: min(1000px, 90vw); aspect-ratio: 1;
+  background: radial-gradient(closest-side, rgba(255,59,47,.20), rgba(255,59,47,.06) 55%, transparent 75%);
+  pointer-events: none;
+}
+.hero-grid { position: relative; display: grid; gap: clamp(40px, 5vw, 72px); align-items: end; }
+@media (min-width: 1000px) { .hero-grid { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); } }
+.kicker { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; color: var(--rec); margin: 0 0 24px; }
+.kicker .sep { opacity: .5; }
+h1 {
+  font-size: clamp(46px, 7.6vw, 112px); line-height: .94; letter-spacing: -.045em; font-weight: 800;
+  margin: 0; max-width: 11ch; text-wrap: balance;
+}
+h1 .muted { color: var(--ink-2); }
+.lede { margin: 26px 0 0; color: var(--ink-2); font-size: clamp(18px, 1.5vw, 21px); max-width: 540px; }
+.lede b { color: var(--ink); font-weight: 600; }
+.ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
+
+.clock-card {
+  position: relative; padding: clamp(22px, 2.4vw, 32px); border-radius: 26px;
+  background: linear-gradient(180deg, rgba(255,255,255,.035), transparent 40%), var(--card);
+  border: 1px solid var(--line-2); box-shadow: var(--shadow);
+}
+.clock-head { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; color: var(--ink-3); }
+.clock-head .mono:first-child { color: var(--ink); }
+.clock { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 18px 0 26px; }
+.clock > div { padding: 14px 6px 12px; border-radius: 16px; background: var(--bg-3); border: 1px solid var(--line); text-align: center; }
+.clock b { display: block; font: 500 clamp(30px, 3.4vw, 46px)/1 "JetBrains Mono", monospace; letter-spacing: -.04em; font-variant-numeric: tabular-nums; }
+.clock .mono { display: block; margin-top: 8px; font-size: 10.5px; color: var(--ink-3); }
+.meter-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.meter-row .mono { color: var(--ink-3); }
+.meter-row b { font-size: clamp(22px, 2vw, 28px); letter-spacing: -.03em; }
+.meter-row b.rec { color: var(--rec); }
+.meter-bar { display: flex; height: 14px; margin: 12px 0; border-radius: 999px; overflow: hidden; background: var(--bg-3); }
+.meter-bar .paid { width: var(--paid, 80%); background: var(--ink); }
+.meter-bar .bonus { flex: 1; background: var(--rec); }
+.meter-note { margin: 16px 0 0; padding-top: 16px; border-top: 1px solid var(--line); color: var(--ink-2); font-size: 15px; }
+.meter-note b { color: var(--ink); font-weight: 600; }
+.js .meter-bar { transform-origin: left center; transform: scaleX(0); transition: transform 1.2s var(--ease) .35s; }
+.js .in .meter-bar { transform: none; }
+
+.covers-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin-top: clamp(40px, 5vw, 64px); }
+.covers-row .mono { color: var(--ink-3); margin-right: 6px; }
+.chip { padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line-2); font-size: 14.5px; font-weight: 500; color: var(--ink-2); }
+
+/* ---------- section heads ---------- */
+.sec { padding: clamp(72px, 10vw, 140px) 0; border-top: 1px solid var(--line); }
+.sec-head { display: grid; grid-template-columns: 1fr; gap: 18px; margin-bottom: clamp(36px, 5vw, 64px); }
+.sec-head .mono { color: var(--rec); display: flex; align-items: center; gap: 10px; margin: 0; }
+.sec-head h2 { font-size: clamp(36px, 5.6vw, 80px); line-height: .98; letter-spacing: -.04em; font-weight: 800; margin: 0; max-width: 16ch; text-wrap: balance; }
+.sec-head p { margin: 0; color: var(--ink-2); font-size: clamp(17px, 1.4vw, 19px); max-width: 560px; }
+@media (min-width: 900px) { .sec-head.split { grid-template-columns: 1.4fr 1fr; align-items: end; column-gap: 60px; } .sec-head.split > div { display: grid; gap: 18px; } }
+
+/* ---------- level finder ---------- */
+.finder { display: grid; gap: 14px; }
+@media (min-width: 900px) { .finder { grid-template-columns: 1.15fr 1fr; } }
+.panel { padding: clamp(22px, 3vw, 36px); border-radius: 26px; border: 1px solid var(--line-2); background: var(--card); }
+.panel-label { color: var(--ink-3); margin: 0; display: block; }
+.count { display: flex; align-items: baseline; gap: 12px; margin: 10px 0 4px; }
+.count output { font-size: clamp(64px, 8vw, 112px); font-weight: 800; letter-spacing: -.05em; line-height: .9; font-variant-numeric: tabular-nums; }
+.count span { color: var(--ink-2); font-size: 18px; }
+
+input[type=range] { -webkit-appearance: none; appearance: none; width: 100%; height: 32px; margin: 14px 0 0; background: transparent; cursor: pointer; }
+input[type=range]::-webkit-slider-runnable-track { height: 6px; border-radius: 999px; background: linear-gradient(to right, var(--rec) var(--p, 20%), var(--bg-3) var(--p, 20%)); }
+input[type=range]::-moz-range-track { height: 6px; border-radius: 999px; background: var(--bg-3); }
+input[type=range]::-moz-range-progress { height: 6px; border-radius: 999px; background: var(--rec); }
+input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 28px; height: 28px; margin-top: -11px; border-radius: 50%; background: var(--ink); border: 5px solid var(--rec); box-shadow: 0 6px 18px rgba(0,0,0,.55); transition: transform .15s ease; }
+input[type=range]::-moz-range-thumb { width: 18px; height: 18px; border-radius: 50%; background: var(--ink); border: 5px solid var(--rec); }
+input[type=range]:active::-webkit-slider-thumb { transform: scale(1.12); }
+input[type=range]:focus-visible { outline: none; }
+input[type=range]:focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 5px var(--rec-soft), 0 0 0 7px var(--rec); }
+input[type=range]:focus-visible::-moz-range-thumb { box-shadow: 0 0 0 5px var(--rec-soft), 0 0 0 7px var(--rec); }
+.range-scale { display: flex; justify-content: space-between; color: var(--ink-3); font-size: 11px; margin-top: 4px; }
+
+.seg { border: 0; padding: 0; margin: 30px 0 0; min-width: 0; }
+.seg legend { padding: 0; margin-bottom: 12px; color: var(--ink-3); }
+.seg-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 8px; }
+.seg label { position: relative; display: block; }
+.seg input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.seg span { display: grid; gap: 3px; padding: 13px 15px; border-radius: 16px; border: 1px solid var(--line-2); font-weight: 600; transition: border-color .2s ease, background .2s ease; }
+.seg small { font: 500 12px "JetBrains Mono", monospace; color: var(--ink-3); }
+.seg label:hover span { border-color: var(--ink-3); }
+.seg input:checked + span { border-color: var(--rec); background: var(--rec-soft); }
+.seg input:focus-visible + span { outline: 2px solid var(--rec); outline-offset: 2px; }
+
+.result { display: flex; flex-direction: column; gap: 18px; background: radial-gradient(120% 90% at 100% 0%, rgba(255,59,47,.16), transparent 60%), var(--card); }
+.spend { margin: 0; font-size: 18px; color: var(--ink-2); }
+.spend b { display: block; font-size: clamp(44px, 5vw, 68px); color: var(--ink); letter-spacing: -.045em; line-height: 1; margin-bottom: 4px; font-variant-numeric: tabular-nums; }
+.verdict { margin: 0; font-size: clamp(18px, 1.5vw, 20px); color: var(--ink-2); max-width: 46ch; }
+.verdict b { color: var(--ink); font-weight: 700; }
+.result .btn { margin-top: auto; align-self: flex-start; }
+
+/* ---------- levels ---------- */
+.tiers { display: grid; grid-template-columns: repeat(auto-fit, minmax(255px, 1fr)); gap: 14px; }
+.tier {
+  position: relative; display: flex; flex-direction: column; gap: 16px;
+  padding: 28px 24px 24px; border-radius: 24px; border: 1px solid var(--line-2); background: var(--card);
+  transition: border-color .3s ease, box-shadow .3s ease, transform .5s var(--ease), opacity .5s var(--ease);
+}
+.tier.is-pick { border-color: var(--rec); box-shadow: 0 0 0 1px var(--rec), var(--shadow); }
+.tier-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.tier h3 { margin: 0; font-size: 23px; letter-spacing: -.02em; }
+.badge { padding: 5px 9px; border-radius: 999px; border: 1px solid var(--line-2); color: var(--ink-2); font: 500 10.5px/1 "JetBrains Mono", monospace; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
+.pick-tag {
+  position: absolute; top: -12px; left: 22px; padding: 6px 10px; border-radius: 999px;
+  background: var(--rec); color: #fff; font: 500 10.5px/1 "JetBrains Mono", monospace; letter-spacing: .08em; text-transform: uppercase;
+  opacity: 0; transform: translateY(4px); transition: opacity .25s ease, transform .25s ease; pointer-events: none;
+}
+.tier.is-pick .pick-tag { opacity: 1; transform: none; }
+.tier-pay { margin: 0; color: var(--ink-3); }
+.tier-get { margin: -6px 0 0; display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 10px; }
+.tier-get b { font-size: clamp(42px, 4vw, 56px); letter-spacing: -.045em; line-height: 1; font-variant-numeric: tabular-nums; }
+.tier-get span { color: var(--ink-2); }
+.tier-bar { display: flex; height: 8px; border-radius: 999px; overflow: hidden; background: var(--rec); }
+.tier-bar i { display: block; width: var(--paid); background: #5A5854; }
+.tier-facts { list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; color: var(--ink-2); font-size: 15.5px; }
+.tier-facts b { color: var(--ink); font-weight: 600; }
+.tier-buy { margin-top: auto; width: 100%; }
+.tier .draft { align-self: center; margin: -6px 0 0; }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 22px; color: var(--ink-3); }
+.legend span { display: inline-flex; align-items: center; gap: 8px; }
+.legend i { width: 18px; height: 6px; border-radius: 99px; background: #5A5854; }
+.legend i.b { background: var(--rec); }
+.no-js-note { padding: 24px; border-radius: 20px; border: 1px solid var(--line-2); }
+
+/* ---------- how it works ---------- */
+.steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; }
+.steps li { padding: 28px 26px; border-radius: 24px; border: 1px solid var(--line); background: var(--bg-2); transition: transform .6s var(--ease), opacity .6s var(--ease); }
+.steps .mono { color: var(--rec); }
+.steps h3 { margin: 16px 0 8px; font-size: 25px; letter-spacing: -.025em; line-height: 1.1; }
+.steps p { margin: 0; color: var(--ink-2); }
+.steps a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--line-2); text-underline-offset: 3px; }
+
+/* ---------- terms ---------- */
+.terms { list-style: none; margin: 0; padding: 0; display: grid; border-top: 1px solid var(--line); }
+@media (min-width: 900px) { .terms { grid-template-columns: 1fr 1fr; column-gap: 56px; } }
+.terms li { display: flex; gap: 14px; padding: 18px 0; border-bottom: 1px solid var(--line); color: var(--ink-2); }
+.terms li::before { content: ""; flex: none; width: 6px; height: 6px; margin-top: 10px; border-radius: 50%; background: var(--rec); }
+
+/* ---------- final CTA ---------- */
+.final { padding: 0 0 clamp(72px, 10vw, 140px); }
+.final-card {
+  display: grid; gap: 28px; padding: clamp(32px, 6vw, 84px); border-radius: 32px; border: 1px solid var(--line-2);
+  background: radial-gradient(120% 150% at 100% 0%, rgba(255,59,47,.30), transparent 55%), var(--bg-2);
+}
+.final h2 { margin: 0; font-size: clamp(42px, 6.6vw, 100px); line-height: .94; letter-spacing: -.045em; font-weight: 800; max-width: 13ch; text-wrap: balance; }
+.final p { margin: 0; color: var(--ink-2); font-size: clamp(17px, 1.4vw, 19px); max-width: 520px; }
+.final .left { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); }
+.final .ctas { margin-top: 4px; }
+
+/* ---------- footer ---------- */
+footer { border-top: 1px solid var(--line); padding: 36px 0; color: var(--ink-3); font-size: 14.5px; }
+footer .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; }
+footer .logo { color: var(--ink); }
+footer .links { display: flex; flex-wrap: wrap; gap: 8px 22px; }
+footer .links a:hover { color: var(--ink); }
+
+/* ---------- sticky mobile bar ---------- */
+.sticky {
+  position: fixed; z-index: 60; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom));
+  display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 8px 8px 18px;
+  border-radius: 999px; border: 1px solid var(--line-2); box-shadow: var(--shadow);
+  background: color-mix(in srgb, var(--bg-3) 90%, transparent); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  transform: translateY(160%); transition: transform .4s var(--ease);
+}
+.sticky.show { transform: none; }
+.sticky .left { display: inline-flex; align-items: center; gap: 8px; font-size: 11.5px; color: var(--ink-2); min-width: 0; white-space: nowrap; }
+.sticky .btns { display: flex; gap: 6px; }
+.sticky .btn { height: 44px; padding: 0 16px; font-size: 15px; }
+@media (min-width: 861px) { .sticky { display: none; } }
+@media (max-width: 860px) { footer { padding-bottom: 104px; } }
+@media (max-width: 380px) { .sticky .btn-ghost { display: none; } }
+
+/* ---------- ended state ---------- */
+.ended .clock b { color: var(--ink-3); }
+.ended .dot { animation: none; background: var(--ink-3); }
+
+/* ---------- reveal on scroll ---------- */
+.js [data-reveal] { opacity: 0; transform: translateY(28px); transition: opacity .7s var(--ease) var(--d, 0s), transform .7s var(--ease) var(--d, 0s); }
+.js [data-reveal].in { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; transition-delay: 0s !important; scroll-behavior: auto !important; }
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="/" class="logo" aria-label="Ohio Real Estate Media, home">
+      <span class="dot" aria-hidden="true"></span>
+      <span>Ohio Real Estate Media<small>COLUMBUS · OH</small></span>
+    </a>
+    <div class="nav-right">
+      <a class="btn btn-ghost" data-href="callUrl" href="tel:+16143041307">Call or text</a>
+      <a class="btn btn-rec" href="#levels">See the levels <span class="arr" aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</header>
+
+<div class="paid-banner" id="paidBanner" role="status" hidden>
+  <div class="wrap">
+    <span class="dot" aria-hidden="true"></span>
+    <p><b>Payment received. Thank you!</b> We'll email your credit balance within one business day.</p>
+    <button type="button" id="paidClose" aria-label="Dismiss">×</button>
+  </div>
+</div>
+
+<main>
+  <!-- ======================= HERO ======================= -->
+  <section class="hero" id="top">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <p class="mono kicker" id="kicker">
+            <span class="dot" aria-hidden="true"></span>
+            <span data-bind="saleName">Year-end credit sale</span>
+            <span class="sep" aria-hidden="true">·</span>
+            <span id="kickerEnds">Ends <span data-bind="endsShort">Dec 31</span></span>
+          </p>
+          <h1>Buy credit now. <span class="muted">Shoot all year for less.</span></h1>
+          <p class="lede">Prepay for next year's listing media before <span data-bind="endsShort">Dec 31</span> and we add up to <b><span data-bind="maxBonus">25%</span> extra credit</b> on top. Spend it on any video, photo or drone shoot for <span data-bind="creditMonths">12</span> months.</p>
+          <div class="ctas">
+            <a class="btn btn-rec" href="#finder">Find my level <span class="arr" aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost" href="#levels">See all levels</a>
+          </div>
+        </div>
+
+        <aside class="clock-card" data-reveal aria-labelledby="clockTitle">
+          <div class="clock-head">
+            <span class="mono" id="clockTitle">Bonus ends in</span>
+            <span class="mono" data-bind="endsLabel">Dec 31 · 11:59 PM ET</span>
+          </div>
+          <div class="clock" role="timer" aria-live="off">
+            <div><b data-t="d">00</b><span class="mono">Days</span></div>
+            <div><b data-t="h">00</b><span class="mono">Hours</span></div>
+            <div><b data-t="m">00</b><span class="mono">Min</span></div>
+            <div><b data-t="s">00</b><span class="mono">Sec</span></div>
+          </div>
+          <div class="meter-row"><span class="mono">You pay</span><b class="num" data-bind="topPay">$10,000</b></div>
+          <div class="meter-bar" id="heroBar" aria-hidden="true"><i class="paid"></i><i class="bonus"></i></div>
+          <div class="meter-row"><span class="mono">You get to spend</span><b class="num rec" data-bind="topCredit">$12,500</b></div>
+          <p class="meter-note">At the <b data-bind="topName">Top Producer</b> level, <b data-bind="topBonus">$2,500</b> of that is on us.</p>
+        </aside>
+      </div>
+
+      <div class="covers-row" id="servicesRow">
+        <span class="mono">Credit works on</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= FINDER ======================= -->
+  <section class="sec" id="finder">
+    <div class="wrap">
+      <div class="sec-head split">
+        <div>
+          <p class="mono"><span class="dot" aria-hidden="true"></span>01 · Find your level</p>
+          <h2>How many listings next year?</h2>
+        </div>
+        <p>Slide to your best guess. We match you to the biggest level you'll actually use up, so none of your credit goes to waste.</p>
+      </div>
+
+      <div class="finder" data-reveal>
+        <div class="panel">
+          <label for="listings" class="mono panel-label">Listings you'll shoot with us</label>
+          <div class="count"><output id="listingsOut" for="listings">8</output><span>listings</span></div>
+          <input type="range" id="listings" min="1" max="40" step="1" value="8">
+          <div class="range-scale mono" aria-hidden="true"><span>1</span><span id="scaleMid">20</span><span id="scaleMax">40</span></div>
+
+          <fieldset class="seg">
+            <legend class="mono">Your usual video</legend>
+            <div class="seg-grid" id="orderSeg"></div>
+          </fieldset>
+        </div>
+
+        <div class="panel result" aria-live="polite">
+          <p class="mono panel-label">Your estimate</p>
+          <p class="spend"><b id="spendOut">$8,000</b>of media next year</p>
+          <p class="verdict" id="verdict">Pick a number to see your level.</p>
+          <a class="btn btn-rec" href="#levels" id="verdictBtn">See the levels <span class="arr" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= LEVELS ======================= -->
+  <section class="sec" id="levels">
+    <div class="wrap">
+      <div class="sec-head split">
+        <div>
+          <p class="mono"><span class="dot" aria-hidden="true"></span>02 · The levels <span id="levelsDraft"></span></p>
+          <h2>Bigger level, bigger bonus.</h2>
+        </div>
+        <p>Pay once. We add bonus credit on top, and every level adds more than the one before it. Use it on anything we shoot.</p>
+      </div>
+      <div class="tiers" id="tierGrid">
+        <noscript><p class="no-js-note">To buy credit, call or text <a href="tel:+16143041307">614-304-1307</a>.</p></noscript>
+      </div>
+      <div class="legend mono" aria-hidden="true">
+        <span><i></i>What you pay</span>
+        <span><i class="b"></i>Bonus credit</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= HOW IT WORKS ======================= -->
+  <section class="sec" id="how">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="mono"><span class="dot" aria-hidden="true"></span>03 · How it works</p>
+        <h2>Pay once. Book like always.</h2>
+      </div>
+      <ol class="steps">
+        <li data-reveal style="--d:0s">
+          <span class="mono">Step 01</span>
+          <h3>Pick your level</h3>
+          <p>Pay once by card on Stripe's secure checkout. It takes about a minute.</p>
+        </li>
+        <li data-reveal style="--d:.08s">
+          <span class="mono">Step 02</span>
+          <h3>We load your credit</h3>
+          <p>Within one business day you get an email with your full balance, bonus included.</p>
+        </li>
+        <li data-reveal style="--d:.16s">
+          <span class="mono">Step 03</span>
+          <h3>Book shoots as usual</h3>
+          <p>Book in <a data-href="bookingUrl" href="https://portal.ohiorealestatemedia.com/book">the portal</a> the way you always do. We take each shoot off your balance and send you what's left.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ======================= TERMS ======================= -->
+  <section class="sec" id="terms">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="mono"><span class="dot" aria-hidden="true"></span>04 · The fine print</p>
+        <h2>Short and simple.</h2>
+      </div>
+      <ul class="terms" id="termsList"></ul>
+    </div>
+  </section>
+
+  <!-- ======================= FINAL CTA ======================= -->
+  <section class="final">
+    <div class="wrap">
+      <div class="final-card" data-reveal>
+        <p class="mono left"><span class="dot" aria-hidden="true"></span><span id="finalLeft">Bonus ends Dec 31</span></p>
+        <h2 id="finalTitle">Lock in your level before the clock runs out.</h2>
+        <p>Not sure which level fits? Call or text <a data-href="callUrl" href="tel:+16143041307"><b data-bind="phone">614-304-1307</b></a> and we'll work it out with you in five minutes.</p>
+        <div class="ctas">
+          <a class="btn btn-rec" href="#levels">Choose my level <span class="arr" aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" data-href="callUrl" href="tel:+16143041307">Call or text</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="/" class="logo"><span class="dot" aria-hidden="true"></span><span>Ohio Real Estate Media<small>COLUMBUS · OH</small></span></a>
+    <div class="links">
+      <a href="/">Home</a>
+      <a data-href="bookingUrl" href="https://portal.ohiorealestatemedia.com/book">Book a shoot</a>
+      <a data-href="callUrl" href="tel:+16143041307" data-bind="phone">614-304-1307</a>
+      <a data-href="emailUrl" href="mailto:office@ohiorealestatemedia.com" data-bind="email">office@ohiorealestatemedia.com</a>
+    </div>
+    <span>© <span id="yr">2026</span> Ohio Real Estate Media</span>
+  </div>
+</footer>
+
+<div class="sticky" id="stickyBar" aria-hidden="true">
+  <span class="left mono"><span class="dot"></span><span id="stickyLeft">Bonus ends Dec 31</span></span>
+  <span class="btns">
+    <a class="btn btn-ghost" data-href="callUrl" href="tel:+16143041307" tabindex="-1">Call</a>
+    <a class="btn btn-rec" href="#levels" tabindex="-1">Buy credit</a>
+  </span>
+</div>
+
+<script>
+/* ============================================================
+   CONFIG: everything you'd want to change lives here.
+   ============================================================ */
+const CONFIG = {
+  // Yellow "draft" tags mark anything that still needs you: missing Stripe links,
+  // example levels and terms to review. Set to false once everything is filled in.
+  showDraftTags: true,
+
+  saleName: "Year-end credit sale",
+
+  // When the bonus stops. Keep the time zone offset: -05:00 is Eastern in winter, -04:00 in summer.
+  // After this moment the page switches itself to "sale ended" and the buy buttons become call buttons.
+  endsAt: "2026-12-31T23:59:59-05:00",
+  endsShort: "Dec 31",                  // used in sentences: "Ends Dec 31"
+  endsLabel: "Dec 31 · 11:59 PM ET",    // shown above the countdown
+
+  creditMonths: 12,                     // how long credit lasts (also used in the terms below)
+
+  bookingUrl: "https://portal.ohiorealestatemedia.com/book",
+  callUrl: "tel:+16143041307",
+  phone: "614-304-1307",
+  email: "office@ohiorealestatemedia.com",
+
+  // Google Analytics ID, like "G-ABC123XYZ". Left empty, nothing is tracked and nothing extra loads.
+  // When set, every "Buy" click is sent as a begin_checkout event with the level's price.
+  analyticsId: "",
+
+  // The levels. You get: pay + bonusPct% of pay.
+  // stripeUrl: the Stripe Payment Link for that level (see README). Empty = the button calls you instead.
+  levelsAreExamples: true,              // shows an "example numbers" tag until you set your own
+  levels: [
+    { id: "starter",  name: "Starter",      pay: 1000,  bonusPct: 10, stripeUrl: "" },
+    { id: "pro",      name: "Pro",          pay: 2500,  bonusPct: 15, stripeUrl: "" },
+    { id: "producer", name: "Producer",     pay: 5000,  bonusPct: 20, stripeUrl: "" },
+    { id: "top",      name: "Top Producer", pay: 10000, bonusPct: 25, stripeUrl: "", badge: "Best rate" },
+  ],
+
+  // "Find my level" calculator. Flat video prices from your pricing section.
+  orders: [
+    { id: "essential", label: "Essential",    price: 500,  one: "Essential video",    many: "Essential videos" },
+    { id: "signature", label: "Signature",    price: 1000, one: "Signature video",    many: "Signature videos" },
+    { id: "d2n",       label: "Day to Night", price: 1500, one: "Day to Night video", many: "Day to Night videos" },
+  ],
+  defaultOrder: "signature",
+  defaultListings: 8,
+  maxListings: 40,
+
+  services: ["Listing video", "Day to Night", "Photography", "Drone", "Agent branding", "Campaigns"],
+
+  // The fine print. {months} becomes creditMonths. draft: true shows a "review" tag.
+  terms: [
+    { text: "Credit works on any service we offer: listing video, photos, drone, branding and campaigns." },
+    { text: "Credit is good for {months} months from the day you buy it.", draft: true },
+    { text: "Shoots are charged at our regular published price on the day you book." },
+    { text: "You can share credit with agents on your team. It can't be exchanged for cash.", draft: true },
+    { text: "We email your remaining balance after every shoot, so you always know where you stand." },
+    { text: "The bonus can't be combined with other promotions.", draft: true },
+  ],
+};
+
+/* ============================================================
+   PAGE LOGIC: no need to edit below this line.
+   ============================================================ */
+(function () {
+  "use strict";
+  const C = CONFIG;
+  const $ = (s, r) => (r || document).querySelector(s);
+  const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
+  const money = n => "$" + Math.round(n).toLocaleString("en-US");
+  const pct = n => (Math.round(n * 10) / 10).toFixed(1).replace(/\.0$/, "") + "%";
+  const pad = n => String(n).padStart(2, "0");
+  const plural = (n, o) => n + " " + (n === 1 ? o.one : o.many);
+  const draft = label => C.showDraftTags ? '<span class="draft">' + label + "</span>" : "";
+  const reducedMotion = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  const levels = C.levels.map(l => {
+    const bonus = Math.round(l.pay * l.bonusPct / 100);
+    const credit = l.pay + bonus;
+    return Object.assign({}, l, { bonus: bonus, credit: credit, off: bonus / credit * 100 });
+  }).sort((a, b) => a.pay - b.pay);
+  const top = levels[levels.length - 1];
+  const maxBonusPct = Math.max.apply(null, levels.map(l => l.bonusPct));
+  const endsAt = new Date(C.endsAt).getTime();
+  const hasClock = !isNaN(endsAt);
+  let isEnded = hasClock && Date.now() >= endsAt;
+
+  /* ---------- text and links from CONFIG ---------- */
+  const binds = {
+    saleName: C.saleName, endsShort: C.endsShort, endsLabel: C.endsLabel,
+    creditMonths: C.creditMonths, maxBonus: maxBonusPct + "%",
+    topPay: money(top.pay), topCredit: money(top.credit), topBonus: money(top.bonus), topName: top.name,
+    phone: C.phone, email: C.email,
+  };
+  $$("[data-bind]").forEach(el => { const v = binds[el.dataset.bind]; if (v != null) el.textContent = v; });
+  const hrefs = { callUrl: C.callUrl, bookingUrl: C.bookingUrl, emailUrl: "mailto:" + C.email };
+  $$("[data-href]").forEach(el => { const v = hrefs[el.dataset.href]; if (v) el.href = v; });
+  $("#yr").textContent = new Date().getFullYear();
+  $("#heroBar").style.setProperty("--paid", (top.pay / top.credit * 100).toFixed(2) + "%");
+
+  $("#servicesRow").insertAdjacentHTML("beforeend", C.services.map(s => '<span class="chip">' + s + "</span>").join(""));
+  $("#termsList").innerHTML = C.terms.map(t =>
+    "<li><span>" + t.text.replace("{months}", C.creditMonths) + (t.draft ? draft("Review") : "") + "</span></li>"
+  ).join("");
+  if (C.levelsAreExamples) $("#levelsDraft").outerHTML = draft("Example numbers");
+
+  /* ---------- level cards ---------- */
+  const buyLabel = l => isEnded ? "Ask about credit" : (l.stripeUrl ? "Buy " + l.name : "Call to buy");
+  const buyHref = l => (!isEnded && l.stripeUrl) ? l.stripeUrl : C.callUrl;
+  $("#tierGrid").innerHTML = levels.map((l, i) =>
+    '<article class="tier" id="lvl-' + l.id + '" data-id="' + l.id + '" data-reveal style="--d:' + (i * 0.08) + 's">' +
+      '<span class="pick-tag">Your level</span>' +
+      '<div class="tier-head"><h3>' + l.name + "</h3>" + (l.badge ? '<span class="badge">' + l.badge + "</span>" : "") + "</div>" +
+      '<p class="mono tier-pay">You pay ' + money(l.pay) + "</p>" +
+      '<p class="tier-get"><b>' + money(l.credit) + "</b><span>to spend</span></p>" +
+      '<div class="tier-bar" style="--paid:' + (l.pay / l.credit * 100).toFixed(2) + '%" aria-hidden="true"><i></i></div>' +
+      '<ul class="tier-facts">' +
+        "<li><b>+" + money(l.bonus) + "</b> bonus credit (" + l.bonusPct + "% extra)</li>" +
+        "<li>Works out to <b>" + pct(l.off) + " off</b> every shoot</li>" +
+        '<li>Covers about <b data-covers>' + "</b></li>" +
+      "</ul>" +
+      '<a class="btn btn-rec tier-buy" data-level="' + l.id + '" href="' + buyHref(l) + '">' + buyLabel(l) + ' <span class="arr" aria-hidden="true">→</span></a>' +
+      (!l.stripeUrl && !isEnded ? draft("Add Stripe link") : "") +
+    "</article>"
+  ).join("");
+
+  /* ---------- level finder ---------- */
+  const range = $("#listings");
+  range.max = C.maxListings;
+  range.value = Math.min(C.defaultListings, C.maxListings);
+  $("#scaleMax").textContent = C.maxListings;
+  $("#scaleMid").textContent = Math.round(C.maxListings / 2);
+  $("#orderSeg").innerHTML = C.orders.map(o =>
+    '<label><input type="radio" name="order" value="' + o.id + '"' + (o.id === C.defaultOrder ? " checked" : "") + ">" +
+    "<span>" + o.label + "<small>" + money(o.price) + "</small></span></label>"
+  ).join("");
+  if (!$('input[name="order"]:checked')) $('input[name="order"]').checked = true;
+
+  const currentOrder = () => C.orders.find(o => o.id === $('input[name="order"]:checked').value) || C.orders[0];
+  // The biggest level whose credit you'd fully use. Below the smallest level, suggest the smallest.
+  const pickLevel = spend => levels.reduce((pick, l) => l.credit <= spend ? l : pick, levels[0]);
+
+  function updateFinder() {
+    const n = +range.value, o = currentOrder(), spend = n * o.price, l = pickLevel(spend);
+    const covers = Math.floor(l.credit / o.price);
+    $("#listingsOut").textContent = n;
+    range.style.setProperty("--p", ((n - range.min) / (range.max - range.min) * 100) + "%");
+    range.setAttribute("aria-valuetext", n + (n === 1 ? " listing" : " listings"));
+    $("#spendOut").textContent = money(spend);
+
+    let msg;
+    if (spend < levels[0].credit) {
+      msg = "<b>" + l.name + "</b> is our smallest level. Its " + money(l.credit) + " of credit covers about " +
+            plural(covers, o) + ", and you have " + C.creditMonths + " months to use it.";
+    } else if (l === top && spend > top.credit) {
+      msg = "<b>" + l.name + "</b> covers " + money(l.credit) + " of that and saves you " + money(l.bonus) +
+            ". Shooting more than that? Call us about a custom level.";
+    } else {
+      msg = "<b>" + l.name + "</b> fits. Pay " + money(l.pay) + ", get " + money(l.credit) + ". That covers " +
+            (covers >= n ? "all " + n + " listings" : covers + " of your " + n + " listings") +
+            " and saves you " + money(l.bonus) + ".";
+    }
+    $("#verdict").innerHTML = msg;
+    const btn = $("#verdictBtn");
+    btn.href = "#lvl-" + l.id;
+    btn.firstChild.textContent = "See " + l.name + " ";
+
+    $$(".tier").forEach(card => {
+      const lv = levels.find(x => x.id === card.dataset.id);
+      card.classList.toggle("is-pick", lv === l);
+      $("[data-covers]", card).textContent = plural(Math.floor(lv.credit / o.price), o);
+    });
+  }
+  range.addEventListener("input", updateFinder);
+  $("#orderSeg").addEventListener("change", updateFinder);
+  updateFinder();
+
+  /* ---------- countdown ---------- */
+  function setEndedState() {
+    document.documentElement.classList.add("ended");
+    $("#kickerEnds").textContent = "Ended " + C.endsShort;
+    $("#clockTitle").textContent = "This sale has ended";
+    $("#finalLeft").textContent = "This sale has ended";
+    $("#stickyLeft").textContent = "Sale ended";
+    $("#finalTitle").textContent = "Missed it? Ask about credit anyway.";
+    $$(".tier").forEach(card => {
+      const a = $(".tier-buy", card), tag = $(".draft", card);
+      a.href = C.callUrl;
+      a.firstChild.textContent = "Ask about credit ";
+      if (tag) tag.remove();
+    });
+  }
+  function tick() {
+    const ms = Math.max(0, endsAt - Date.now());
+    const d = Math.floor(ms / 864e5), h = Math.floor(ms / 36e5) % 24, m = Math.floor(ms / 6e4) % 60, s = Math.floor(ms / 1e3) % 60;
+    const parts = { d: pad(d), h: pad(h), m: pad(m), s: pad(s) };
+    $$("[data-t]").forEach(el => { el.textContent = parts[el.dataset.t]; });
+    if (ms > 0) {
+      const short = d > 0 ? d + "d " + pad(h) + "h left" : pad(h) + ":" + pad(m) + ":" + pad(s) + " left";
+      $("#stickyLeft").textContent = short;
+      $("#finalLeft").textContent = "Bonus ends in " + (d > 0 ? d + (d === 1 ? " day" : " days") + ", " : "") + pad(h) + ":" + pad(m) + ":" + pad(s);
+    } else if (!document.documentElement.classList.contains("ended")) {
+      isEnded = true;
+      setEndedState();
+    }
+  }
+  if (hasClock) {
+    if (isEnded) setEndedState();
+    tick();
+    if (!isEnded) { const timer = setInterval(() => { tick(); if (isEnded) clearInterval(timer); }, 1000); }
+  } else {
+    $(".clock").hidden = true;
+  }
+
+  /* ---------- reveal on scroll ---------- */
+  const revealEls = $$("[data-reveal]");
+  if ("IntersectionObserver" in window && !reducedMotion) {
+    const io = new IntersectionObserver(entries => entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+    }), { rootMargin: "0px 0px -8% 0px" });
+    revealEls.forEach(el => io.observe(el));
+  } else {
+    revealEls.forEach(el => el.classList.add("in"));
+  }
+
+  /* ---------- sticky bar (phones) ---------- */
+  const bar = $("#stickyBar");
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(([e]) => {
+      const show = !e.isIntersecting && e.boundingClientRect.top < 0;
+      bar.classList.toggle("show", show);
+      bar.setAttribute("aria-hidden", show ? "false" : "true");
+      $$("a", bar).forEach(a => a.tabIndex = show ? 0 : -1);
+    }).observe($("#top"));
+  }
+
+  /* ---------- after Stripe sends people back (?paid=1) ---------- */
+  if (new URLSearchParams(location.search).has("paid")) {
+    $("#paidBanner").hidden = false;
+    $("#paidClose").addEventListener("click", () => { $("#paidBanner").hidden = true; });
+  }
+
+  /* ---------- analytics (optional) ---------- */
+  if (C.analyticsId) {
+    const s = document.createElement("script");
+    s.async = true;
+    s.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(C.analyticsId);
+    document.head.appendChild(s);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { dataLayer.push(arguments); };
+    gtag("js", new Date());
+    gtag("config", C.analyticsId);
+  }
+  document.addEventListener("click", e => {
+    const a = e.target.closest(".tier-buy");
+    if (!a || !window.gtag) return;
+    const l = levels.find(x => x.id === a.dataset.level);
+    gtag("event", "begin_checkout", { currency: "USD", value: l.pay, items: [{ item_id: l.id, item_name: l.name + " credit", price: l.pay, quantity: 1 }] });
+  });
+})();
+</script>
+</body>
+</html>
